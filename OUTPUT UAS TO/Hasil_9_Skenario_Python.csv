@@ -1,0 +1,10 @@
+Scenario,Selling expectation,Purchase expectation,Expected TCM IV (Python EV),Monte Carlo mean TCM IV,Monte Carlo SD TCM IV,Monte Carlo CV (SD/EV),Article Table 9 mean,Article Table 9 SD,Article Table 9 CV,Production quantities changed? (Python),Production quantities changed? (Article),Product keep/drop changed? (Python),Product keep/drop changed? (Article),Group keep/drop changed? (Python),Group keep/drop changed? (Article),Division keep/drop changed? (Python),Division keep/drop changed? (Article),Active groups count,Active groups
+1,normal,normal,228874.42127500044,229370.5695024678,80752.7702059059,0.3528256663896866,228873,80040,0.35,no,no,no,no,no,no,no,no,4,"G1, G2, G3, G5"
+2,normal,pessimistic,210152.3862183316,210236.96257783443,80963.98007741306,0.38526319655156294,210152,80596,0.38,no,no,no,no,no,no,no,no,4,"G1, G2, G3, G5"
+3,normal,optimistic,247718.2342586001,247350.20586808605,81597.06992568662,0.3293946857400296,247708,80711,0.33,yes,yes,no,no,no,no,no,no,4,"G1, G2, G3, G5"
+4,pessimistic,normal,167957.75460833503,168249.24184162237,83208.23544653245,0.49541169230660326,167957,82631,0.49,no,no,no,no,no,no,no,no,4,"G1, G2, G3, G5"
+5,pessimistic,pessimistic,149888.95501583337,150300.94021521488,80592.35097715602,0.5376803845796558,149880,80317,0.54,yes,yes,yes,yes,no,no,no,no,4,"G1, G2, G3, G5"
+6,pessimistic,optimistic,186679.78966500156,187313.15545615752,83981.55780433056,0.44986957589268856,186678,83226,0.45,no,no,no,no,no,no,no,no,4,"G1, G2, G3, G5"
+7,optimistic,normal,289887.4991776665,290012.47910476394,83774.91481520367,0.28899112605010824,289877,82890,0.29,yes,yes,no,no,no,no,no,no,4,"G1, G2, G3, G5"
+8,optimistic,pessimistic,271069.052885,271506.44727505447,83721.30037523252,0.30885598884927284,271069,83371,0.31,no,no,no,no,no,no,no,no,4,"G1, G2, G3, G5"
+9,optimistic,optimistic,308781.5675919334,308444.42554839613,83665.55151456669,0.27095384017589386,308770,83514,0.27,yes,yes,no,no,no,no,no,no,4,"G1, G2, G3, G5"

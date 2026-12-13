@@ -1,0 +1,7 @@
+Target VaR,Metode/sumber,Status,Expected CM IV,Peluang aktual,Objective saat Optimize,Std Dev CM IV,Produksi P1-P12
+0.99,"Artikel Gutiérrez (2021), Table 10",Benchmark publikasi,213637.0,0.994,,,"[500, 750, 0, 750, 708, 0, 0, 0, 0, 0, 600, 420]"
+0.99,Analytic Solver lokal (rerun kelompok),Berhasil: Optimize + Simulation Run Once,213637.0,0.994,242520.70397489076,76743.0,"[500, 750, 0, 750, 708, 0, 0, 0, 0, 0, 600, 420]"
+0.99,Python PuLP/HiGHS (SAA),Optimal,213499.61170600005,0.99342,213499.61170600005,,"[500, 750, 0, 750, 706, 0, 0, 0, 0, 0, 600, 420]"
+0.95,"Artikel Gutiérrez (2021), Table 10",Benchmark publikasi,217469.0,0.952,,,"[500, 750, 0, 750, 0, 679, 0, 0, 0, 0, 600, 420]"
+0.95,Analytic Solver lokal (rerun kelompok),Belum berhasil / hasil Run Once belum terverifikasi,,,,,Belum tersedia
+0.95,Python PuLP/HiGHS (SAA),Optimal,219084.37347350002,0.9376,219084.37347350002,,"[500, 749, 0, 747, 0, 700, 0, 0, 0, 0, 600, 420]"
